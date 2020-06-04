@@ -1,4 +1,4 @@
-Welcome to the DshekBookstore wiki!
+Welcome to the Dshek Bookstore 
 
 A good bookshop is the best place to shop (and the best place to work!) because you are literally surrounded by books all day long. Bound in the pages of each book, lining each and every shelf, countless new worlds are waiting to be discovered, new characters to love and fresh knowledge to absorb.
 
