@@ -5,12 +5,12 @@ A good bookshop is the best place to shop (and the best place to work!) because 
                                      WELCOME TO MY READING WORLD
 ![hard work pays, so as reading books.](https://images.pexels.com/photos/326511/pexels-photo-326511.jpeg?cs=srgb&dl=apple-computer-desk-devices-326511.jpg&fm=jpg)!   
 
-# CATEGORIES        |  * BEST SELLERS
-##* BUSINESS          |  ##* PRINCIPLES OF ACCOUNTING
+# CATEGORIES        |   BEST SELLERS
+* BUSINESS          |   PRINCIPLES OF ACCOUNTING
 * ENGINEERING       |  C# PROGRAMMING LANGUAGE 
-*`` FICTION           |  ``* SIPHO THE MAGIC GIRL
-~~* COOKING           |  ~~* 100 RECIPES TO LOOSE WEIGHT
-!* INTERIOR DECOR    |  <*> TRANSFORMATION OF THE ANTIENT HOUSE
+* FICTION           |   SIPHO THE MAGIC GIRL
+* COOKING           |   100 RECIPES TO LOOSE WEIGHT
+* INTERIOR DECOR    |   TRANSFORMATION OF THE ANTIENT HOUSE
 
 ![NEW RELEASE](https://images.pexels.com/photos/895223/pexels-photo-895223.jpeg?cs=srgb&dl=you-need-fresh-herbs-in-your-life-book-beside-white-mortar-895223.jpg&fm=jpg)  |  ![](https://images.pexels.com/photos/2909822/pexels-photo-2909822.jpeg?cs=srgb&dl=a-colorful-sliced-pizza-2909822.jpg&fm=jpg)
 
