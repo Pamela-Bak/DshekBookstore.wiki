@@ -1,4 +1,4 @@
-Welcome to the Dshek Bookstore 
+                                          Welcome to the Dshek Bookstore 
 
 A good bookshop is the best place to shop (and the best place to work!) because you are literally surrounded by books all day long. Bound in the pages of each book, lining each and every shelf, countless new worlds are waiting to be discovered, new characters to love and fresh knowledge to absorb.
 
@@ -11,6 +11,8 @@ A good bookshop is the best place to shop (and the best place to work!) because 
 * FICTION           |  * SIPHO THE MAGIC GIRL
 * COOKING           |  * 100 RECIPES TO LOOSE WEIGHT
 * INTERIOR DECOR    |  * TRANSFORMATION OF THE ANTIENT HOUSE
+
+![NEW RELEASE](https://images.pexels.com/photos/895223/pexels-photo-895223.jpeg?cs=srgb&dl=you-need-fresh-herbs-in-your-life-book-beside-white-mortar-895223.jpg&fm=jpg)
 
 
 
