@@ -7,8 +7,8 @@ A good bookshop is the best place to shop (and the best place to work!) because 
 
 # CATEGORIES        |  * BEST SELLERS
 ##* BUSINESS          |  ##* PRINCIPLES OF ACCOUNTING
-* ENGINEERING       |  * C# PROGRAMMING LANGUAGE 
-``* FICTION           |  ``* SIPHO THE MAGIC GIRL
+* ENGINEERING       |  C# PROGRAMMING LANGUAGE 
+*`` FICTION           |  ``* SIPHO THE MAGIC GIRL
 ~~* COOKING           |  ~~* 100 RECIPES TO LOOSE WEIGHT
 !* INTERIOR DECOR    |  <*> TRANSFORMATION OF THE ANTIENT HOUSE
 
