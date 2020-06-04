@@ -1,0 +1,17 @@
+Welcome to the DshekBookstore wiki!
+
+A good bookshop is the best place to shop (and the best place to work!) because you are literally surrounded by books all day long. Bound in the pages of each book, lining each and every shelf, countless new worlds are waiting to be discovered, new characters to love and fresh knowledge to absorb.
+
+                                     WELCOME TO MY READING WORLD
+![hard work pays, so as reading books.](https://www.pexels.com/photo/books-business-computer-connection-459654/)
+
+# CATEGORIES        |  # BEST SELLERS
+* BUSINESS          |  * PRINCIPLES OF ACCOUNTING
+* ENGINEERING       |  * C# PROGRAMMING LANGUAGE 
+* FICTION           |  * SIPHO THE MAGIC GIRL
+* COOKING           |  * 100 RECIPES TO LOOSE WEIGHT
+* INTERIOR DECOR    |  * TRANSFORMATION OF THE ANTIENT HOUSE
+
+![NEW RELEASE MAG](https://www.pexels.com/photo/you-need-fresh-herbs-in-your-life-book-beside-white-mortar-and-pestle-on-table-895223/)  |     ![Classy](https://www.pexels.com/photo/apple-devices-books-business-coffee-572056/)
+
+
